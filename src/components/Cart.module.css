@@ -1,0 +1,102 @@
+.cartContainer {
+  background-color: var(--white);
+  border-radius: 1.2rem;
+  width: 38.4rem;
+  height: auto;
+  padding: 2.4rem;
+
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  gap: 2.4rem;
+}
+
+.cartTitle {
+  color: var(--red);
+  font: var(--tp-2);
+}
+
+.cartEmptyContainer {
+  padding: 1.6rem 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.cartEmptyImg {
+  width: 12.8rem;
+  height: auto;
+}
+
+.cartEmptyText {
+  color: var(--rose-500);
+  font: var(--tp-4b);
+}
+
+.cartFilledContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.cartItemsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.cartTotalContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cartTotalText {
+  font: var(--tp-4);
+}
+
+.cartTotalPrice {
+  font: var(--tp-2);
+}
+
+.carbonNeutralContainer {
+  background-color: var(--rose-50);
+  padding: 1.6rem;
+  border-radius: 0.8rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.carbonNeutralImg {
+  width: 2rem;
+  height: auto;
+}
+
+.carbonNeutralText {
+  font: var(--tp-4);
+}
+
+.confirmOrderButton {
+  color: var(--white);
+  font: var(--tp-3);
+  background-color: var(--red);
+  border-radius: 100rem;
+  padding: 1.6rem 2.4rem;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.confirmOrderButton:hover {
+  background-color: color-mix(in srgb, var(--red), black 25%);
+}
+
+@media (max-width: 48em) {
+  .cartContainer {
+    width: 100%;
+  }
+}

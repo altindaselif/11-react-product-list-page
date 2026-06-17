@@ -1,0 +1,53 @@
+.productContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.productImgContainer {
+  position: relative;
+  margin-bottom: 1.6rem;
+}
+
+.productImg {
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+  border: 0.2rem solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.productImgActive {
+  border-color: var(--red);
+}
+
+.productDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.detailsSubtitle {
+  color: var(--rose-500);
+  font: var(--tp-4);
+}
+
+.detailsTitle {
+  font: var(--tp-3);
+}
+
+.detailsPrice {
+  color: var(--red);
+  font: var(--tp-3);
+}
+
+@media (max-width: 24em) {
+  .productContainer {
+    width: 100%;
+  }
+
+  .productImg {
+    width: 100%;
+    height: auto;
+  }
+}

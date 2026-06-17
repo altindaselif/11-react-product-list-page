@@ -1,0 +1,21 @@
+.mainContainer {
+  display: flex;
+  gap: 3.2rem;
+}
+
+.productMainContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3.2rem;
+}
+
+.productTitle {
+  font: var(--tp-1);
+}
+
+@media (max-width: 48em) {
+  .mainContainer {
+    display: flex;
+    flex-direction: column;
+  }
+}

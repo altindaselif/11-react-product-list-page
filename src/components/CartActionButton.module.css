@@ -1,0 +1,83 @@
+.productAddCartButton,
+.productQuantityContainer {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+
+  width: 16rem;
+  height: 4.4rem;
+  border-radius: 100rem;
+  padding: 1.2rem;
+
+  display: flex;
+  align-items: center;
+}
+
+.productAddCartButton {
+  color: var(--rose-900);
+  background-color: var(--white);
+  border: 0.1rem var(--rose-400) solid;
+  justify-content: center;
+  gap: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.addCartButtonIcon {
+  width: 2rem;
+  height: auto;
+}
+
+.addCartButtonText {
+  font: var(--tp-4b);
+}
+
+.productAddCartButton:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.productQuantityContainer {
+  background-color: var(--red);
+  border: 0.1rem var(--red) transparent;
+  justify-content: space-between;
+}
+
+.quantityControlButton {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 0.1rem solid var(--white);
+  transition: background-color 0.2s ease;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quantityText {
+  color: var(--white);
+  font: var(--tp-4b);
+}
+
+.quantityControlButton:hover {
+  background-color: var(--white);
+}
+
+.quantityControlButton:hover .quantityControlIcon {
+  filter: brightness(0) saturate(100%) invert(29%) sepia(86%) saturate(2059%)
+    hue-rotate(349deg) brightness(87%) contrast(90%);
+}
+
+.quantityControlButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quantityControlButton:disabled:hover {
+  background-color: transparent;
+}
+
+.quantityControlButton:disabled:hover .quantityControlIcon {
+  filter: none;
+}

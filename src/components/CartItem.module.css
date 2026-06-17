@@ -1,0 +1,62 @@
+.cartItemContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cartItemDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.cartItemTitle {
+  font: var(--tp-4b);
+}
+
+.cartItemPriceContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.cartItemQuantity {
+  color: var(--red);
+  font: var(--tp-4b);
+}
+
+.cartItemSinglePrice {
+  color: var(--rose-500);
+  font: var(--tp-4);
+}
+
+.cartItemTotalPrice {
+  color: var(--rose-500);
+  font: var(--tp-4b);
+}
+
+.cartItemRemoveButton {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 0.1rem solid var(--rose-400);
+  transition: all 0.2s ease;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cartItemRemoveButton:hover {
+  border-color: var(--rose-900);
+}
+
+.cartItemRemoveButton:hover img {
+  filter: brightness(0) saturate(100%) invert(13%) sepia(16%) saturate(1637%)
+    hue-rotate(338deg) brightness(94%) contrast(98%);
+}
+
+.cartItemDivider {
+  border: none;
+  border-top: 0.1rem solid var(--rose-100);
+}
